@@ -1,0 +1,20 @@
+name: CI/CD Practical
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    - name: Build
+      run: echo "Building project..."
+
+    - name: Test
+      run: echo "Testing project..."
+
+    - name: Deploy
+      run: echo "Deploying project..."
